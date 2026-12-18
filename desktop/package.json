@@ -1,0 +1,20 @@
+{
+  "name": "fanqie-batch-import-desktop",
+  "version": "2.0.0",
+  "private": true,
+  "description": "番茄批量导入助手 桌面版（Tauri 2 / Rust）",
+  "scripts": {
+    "tauri": "tauri",
+    "sync-engine": "node scripts/sync-engine.mjs",
+    "build": "node scripts/sync-engine.mjs && tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lihengwang121-maker/fanqie-batch-import.git",
+    "directory": "desktop"
+  }
+}

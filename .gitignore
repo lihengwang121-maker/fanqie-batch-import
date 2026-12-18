@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+desktop/node_modules/
+
+# runtime data / sensitive (login state, chapters, progress)
+data/
+*.log
+
+# build outputs & generated assets
+desktop/dist/
+desktop/src-tauri/target/
+desktop/src-tauri/engine/
+desktop/src-tauri/gen/
+
+# local env / OS junk
+.env
+.env.*
+.DS_Store
+Thumbs.db

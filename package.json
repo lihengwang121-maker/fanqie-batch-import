@@ -1,0 +1,27 @@
+{
+  "name": "fanqie-batch-import",
+  "version": "2.0.0",
+  "private": true,
+  "description": "番茄小说作家后台章节批量导入助手（本地工具）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lihengwang121-maker/fanqie-batch-import.git"
+  },
+  "keywords": [
+    "fanqie",
+    "fanqienovel",
+    "novel",
+    "batch-import",
+    "playwright",
+    "tauri"
+  ]
+}
